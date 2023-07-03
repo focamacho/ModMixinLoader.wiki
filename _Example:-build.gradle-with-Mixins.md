@@ -10,7 +10,7 @@ buildscript {
 }
 
 apply plugin: 'net.minecraftforge.gradle'
-
+apply plugin: 'org.spongepowered.mixin'
 apply plugin: 'eclipse'
 
 version = '1.0'
