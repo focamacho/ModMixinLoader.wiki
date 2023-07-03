@@ -5,10 +5,12 @@ buildscript {
     }
     dependencies {
         classpath 'net.minecraftforge.gradle:ForgeGradle:4.+'
+        classpath 'org.spongepowered:mixingradle:0.7-SNAPSHOT'
     }
 }
 
 apply plugin: 'net.minecraftforge.gradle'
+
 apply plugin: 'eclipse'
 
 version = '1.0'
@@ -34,8 +36,8 @@ minecraft {
     }
 }
 
-
 repositories {
+    maven { url = "https://repo.spongepowered.org/repository/maven-public/" }
     maven { url = "https://repo.spongepowered.org/repository/maven-public/" }
 }
 
