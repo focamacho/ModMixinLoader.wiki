@@ -38,7 +38,6 @@ minecraft {
 
 repositories {
     maven { url = "https://repo.spongepowered.org/repository/maven-public/" }
-    maven { url = "https://repo.spongepowered.org/repository/maven-public/" }
 }
 
 dependencies {
