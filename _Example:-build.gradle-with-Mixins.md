@@ -2,6 +2,7 @@
 buildscript {
     repositories {
         maven { url = 'https://files.minecraftforge.net/maven' }
+        maven { url = "https://repo.spongepowered.org/repository/maven-public/" }
     }
     dependencies {
         classpath 'net.minecraftforge.gradle:ForgeGradle:4.+'
