@@ -20,6 +20,10 @@ archivesBaseName = 'MixinExample'
 
 sourceCompatibility = targetCompatibility = compileJava.sourceCompatibility = compileJava.targetCompatibility = '1.8'
 
+mixin {
+    add sourceSets.main, "mixins.mixinexample.refmap.json"
+}
+
 minecraft {
     mappings channel: 'snapshot', version: '20171003-1.12'
 
