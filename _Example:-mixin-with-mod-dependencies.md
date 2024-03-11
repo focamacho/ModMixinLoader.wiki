@@ -1,7 +1,7 @@
 ```json
 {
   "required": false,
-  "package": "com.example.your.mixin.package",
+  "package": "com.mixinexample.your.mixin.package",
   "refmap": "mixins.mixinexample.refmap.json",
   "target": "@env(DEFAULT)",
   "minVersion": "0.8",
